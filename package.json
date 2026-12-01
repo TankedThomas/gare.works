@@ -19,7 +19,7 @@
     "astro": "^7.4.13",
     "axios": "^1.21.0",
     "font-awesome": "^4.7.0",
-    "sass-embedded": "^1.107.1"
+    "sass-embedded": "^1.108.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.6"
