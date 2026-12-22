@@ -12,17 +12,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/mdx": "^8.2.1",
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "astro": "^7.4.14",
+    "astro": "^7.5.3",
     "axios": "^1.22.0",
     "font-awesome": "^4.7.0",
-    "sass-embedded": "^1.108.2"
+    "sass-embedded": "^2.3.0"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.12"
   },
   "allowScripts": {
     "sharp@0.34.5": true,
